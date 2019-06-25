@@ -31,7 +31,8 @@ they have the tenacity or contacts—though it moves about within the
 Ashtari Cloud.
 
 # Notable Locations
-Aleph: Between the poisonous gasses and tectonic
+### Aleph:
+Between the poisonous gasses and tectonic
 instability, Aleph would be a planet to avoid if it weren’t
 for its mineral stores. Most of the wealth dug from the
 planet is taxed heavily by the Governor, leading to frequent
