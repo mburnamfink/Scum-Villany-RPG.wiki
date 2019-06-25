@@ -1,0 +1,1 @@
+Make sure you guys can change a wiki page
