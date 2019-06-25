@@ -31,28 +31,28 @@ they have the tenacity or contacts—though it moves about within the
 Ashtari Cloud.
 
 # Notable Locations
-### Aleph:
+### Aleph
 Between the poisonous gasses and tectonic
 instability, Aleph would be a planet to avoid if it weren’t
 for its mineral stores. Most of the wealth dug from the
 planet is taxed heavily by the Governor, leading to frequent
 unrest with the miners.
 
-### Ashtari Cloud: 
+### Ashtari Cloud:
 An Ur ship suffered a mishap here,
 generating an in-system nebula. Normal propulsion is
 minimal and nav systems are dodgy. The Maelstrom
 pirates have figured out how to navigate the cloud, and
 made their base of operations within its protective shroud.
 
-### The Straylight: 
+### The Straylight
 The latest fad, the Straylight is an upscale
 club and cocktail bar where elites can wine and dine. It
 usually orbits Aleph, though it can move to other planets
 and moons in the system. Its owner, Chance, runs a tight
 establishment, but things can sometimes get out of hand.
 
-### Baftoma “The Husk”: 
+### Baftoma “The Husk”
 Resource exploitation by the
 Hegemony is comprehensive, and planets incapable of
 sustaining life are stripped to their core. Baftoma was
