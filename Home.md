@@ -1,4 +1,4 @@
 Welcome to the Scum-Villany-RPG wiki!
 
-[Rules]
-[Procyon Sector]
+* [[Rules]]
+* [[Procyon Sector]]
