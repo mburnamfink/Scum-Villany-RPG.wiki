@@ -12,7 +12,7 @@ Beyond that, Ur artifacts could do literally _anything_. The only predictable th
 ![Procyon Sector Map](https://github.com/mburnamfink/Scum-Villany-RPG/blob/master/img/Procyon%20Sector.JPG)
 
 ## Systems
-* **Rin:** The entry point to the Procyon sector, Rin was colonized
+* [[**Rin:**]] The entry point to the Procyon sector, Rin was colonized
 a little over a hundred years ago by House Nim-Amar.
 It has never been an important sector, so Malklaith’s
 never invested more than a minimum of resources in
@@ -22,3 +22,36 @@ House. Galactic law is more present here than the rest of
 the sector, as this is the seat of the sector’s administration
 and contains gates to three systems, including a path
 towards the rest of the Hegemony.
+
+* [[**Holt**]] Holt was the second Procyon system to be colonized,
+though the Rin-Holt gate was troublesome to stabilize.
+Hegemonic scientists eventually found a series of Ur keys
+in the system that forced the gate to consistently lead
+to Holt. The gate remains temperamental, however, and
+has been known to open on its own. No ships have come
+through during these spontaneous openings—so far. The
+Holt system star burns white, though it is far older than
+stars of this type should be, which Hegemonic scientists
+attribute to ancient Ur manipulation.
+
+* [[**Iota**]] The planets in Iota orbit a pair of semi-detached binary
+stars—a yellow sun (Iota-1) and a brown dwarf (Iota-2). By
+the time the Hegemony arrived, there were two asteroid
+belts. One of these belts still has a large portion of a
+shattered planet remaining in its midst. Although both
+belts were clearly planets once upon a time, nobody is
+sure what sort of calamity could have shattered them.
+Not to look a gift horse in the mouth, the Guild wasted no
+time in setting up the Iota shipyards, which service many
+ships in the sector.
+
+* [[**Brekk**]] Considered by many to be more civilized than much of the
+rest of Procyon, this system is home to many of the finer
+aspects of the Hegemony—education, art, and culture.
+Wealth and culture means the Legion presence is strong
+in the sector, protecting the elite. However, there are
+many odd, non-Starsmith-maintained hyperspace lanes
+that bend strangely, making long loops perpendicular to
+planetary orbits. Pilots map these so-called “dark lanes,”
+making it easy to dodge patrols if one is willing to take
+one’s time, and has the skills necessary to navigate them.
