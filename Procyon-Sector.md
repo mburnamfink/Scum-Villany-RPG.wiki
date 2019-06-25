@@ -1,7 +1,7 @@
 The Procyon Sector is a fringe region on the edge of space, where Hegemony control is weak and gangs and weird sects via for power.  The overall feel of _Scum & Villainy_ is like a Canadian TV knock-off of _Star Wars_. Ships go _vroom_, blasters go _pew pew_, aliens walk among us, and a mystic energy binds the universe together.  We'll fill in the exact details as we go.
 
 ## Common Knowledge
-The Hegemony rules the galaxy. Closer to the Core, things are locked down pretty tight, but this is the Procyon Sector, and a lot of that ruling is in name only around here.  The Hegemony is a byzantine mess of Great Houses, Tech Guilds, Official Cults, and other officious assholes.
+The Hegemony rules the galaxy. Closer to the Core, things are locked down pretty tight, but this is the Procyon Sector, and a lot of that ruling is in name only around here.  The Hegemony is a byzantine mess of Great Houses, Tech Guilds, Official Cults, and other officious assholes.  Against the Hegemony are the Syndicates: Criminals, pirates, renegades, the Syndicates do things their own way, but doesn't make them righteous. And various Weird groups of aliens, cultists, and ideologies seek to manipulate the energy of The Way for their own ends.
 
 The Way is a mystical field of energy that binds the universe together. Some people can tap into The Way to do impossible things, but everyone living is just a ignorant child compared to the Ur. The Ur, a vanished race (or races) of powerful aliens. Their ruins and artifacts dot space. Two classes of Ur relics are pretty common. Urbots have an AI core in a modern robot chassis. By law, Urbots are supposed to mindwiped every year to prevent them from gaining sentience, but that's not always followed.
 
