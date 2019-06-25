@@ -16,17 +16,17 @@ When you're doing something where there is a chance of failure. *"Time to get ou
 1) State what you want and how you're doing it: *Get to the ship. Run and dodge.*
 2) We'll agree on one of the 12 Actions listed on your character sheet. I state Position (Controlled, Risky, Dangerous) and likely Effect (Increased, Expected, Reduced)
 3) Optionally gain extra dice by:
-  * Push Yourself (2 Stress) for +1d
-  * Get an Assist from a teammate for +1d (1 of their Stress)
-  * Use a Gambit for +1d
-  * Take a Devil's Bargain for +1d.
+    * Push Yourself (2 Stress) for +1d
+    * Get an Assist from a teammate for +1d (1 of their Stress)
+    * Use a Gambit for +1d
+    * Take a Devil's Bargain for +1d.
 4) Roll the dice! Highest result counts. If you're rolling 0d, roll 2d6 and use the lowest.
-  * multiple 6s: Crit!
-  * single 6: Clean success.
-  * 4 or 5: Success with Consequence
-  * 1-3: Failure with Consequence.
+    * multiple 6s: Crit!
+    * single 6: Clean success.
+    * 4 or 5: Success with Consequence
+    * 1-3: Failure with Consequence.
 5) Optionally Resist the Consquences.
-  * Roll Attribute. 6 - highest D is how much Stress you Fill.
+    * Roll Attribute. 6 - highest D is how much Stress you Fill.
 6) If the situation was Risky and you rolled at least one 6 without spending a Gambit, gain a Gambit. If the situation was desperate, mark XP.
 
 Generally, doing stuff involves Filling and Clearing Clocks. A Clock is a threat of something that might happen. When it's filled, the situation changes. Some clocks can go backwards, or in game terms are Cleared.
