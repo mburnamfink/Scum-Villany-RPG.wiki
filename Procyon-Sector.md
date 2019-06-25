@@ -12,4 +12,4 @@ across a system may require two dozen such stops.
 
 Beyond that, Ur artifacts could do literally _anything_. The only predictable thing about artifacts is that they are unpredictable.
 
-![Procyon Sector] (https://github.com/mburnamfink/Scum-Villany-RPG/blob/master/img/Procyon%20Sector.JPG)
+![Procyon Sector Map](https://github.com/mburnamfink/Scum-Villany-RPG/blob/master/img/Procyon%20Sector.JPG)
