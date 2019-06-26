@@ -55,3 +55,6 @@ that bend strangely, making long loops perpendicular to
 planetary orbits. Pilots map these so-called “dark lanes,”
 making it easy to dodge patrols if one is willing to take
 one’s time, and has the skills necessary to navigate them.
+
+# [[Factions]]
+[Faction Tracker]
