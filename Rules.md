@@ -8,7 +8,7 @@ The answers to that question create a *shared imagination*.  The goal of the gam
 
 > You choose what you want to see in the story and attempt to make it happen, describing the fiction of the scene and what your character does and engaging with rules as you go to determine outcomes. The term for this style of play is **fiction-first gaming**...
 
-> Not so in fiction-first gaming. You say what your character does in the scene you and your group at the table are collectively weaving. You engage with the fiction first, describe the narrative, and then apply rules (like action rolls) if they’re called for and appropriate. Your choices are only constrained by the fictional context in which you make those choices. Often you’re not even sure what mechanics to engage with until you examine the fictional context you’re in.
+> In fiction-first gaming you say what your character does in the scene you and your group at the table are collectively weaving. You engage with the fiction first, describe the narrative, and then apply rules (like action rolls) if they’re called for and appropriate. Your choices are only constrained by the fictional context in which you make those choices. Often you’re not even sure what mechanics to engage with until you examine the fictional context you’re in.
 
 ## Core Resolution Mechanic-The Action Roll
 Scum & Villainy uses six-sided dice for everything.
@@ -17,7 +17,7 @@ When you're doing something where there is a chance of failure. *"Time to get ou
 
 1) State what you want and how you're doing it: *Get to the ship. Run and dodge.*
 2) We'll agree on one of the 12 Actions listed on your character sheet. I state Position (Controlled, Risky, Dangerous) and likely Effect (Increased, Expected, Reduced)
-3) Optionally gain extra dice by:
+3) You have base dice equal to your Action Rating. Optionally gain extra dice by:
     * Push Yourself (2 Stress) for +1d
     * Get an Assist from a teammate for +1d (1 of their Stress)
     * Use a Gambit for +1d
