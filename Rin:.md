@@ -38,7 +38,7 @@ for its mineral stores. Most of the wealth dug from the
 planet is taxed heavily by the Governor, leading to frequent
 unrest with the miners.
 
-### Ashtari Cloud:
+### Ashtari Cloud
 An Ur ship suffered a mishap here,
 generating an in-system nebula. Normal propulsion is
 minimal and nav systems are dodgy. The Maelstrom
