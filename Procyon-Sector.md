@@ -1,16 +1,5 @@
 The Procyon Sector is a fringe region on the edge of space, where Hegemony control is weak and gangs and weird sects via for power.  The overall feel of _Scum & Villainy_ is like a Canadian TV knock-off of _Star Wars_. Ships go _vroom_, blasters go _pew pew_, aliens walk among us, and a mystic energy binds the universe together.  We'll fill in the exact details as we go.
 
-Scum and Villainy is a game powered by Blades in the Dark about
-the crew of a spaceship, trying to keep flying and make ends meet
-while under the iron-fisted rule of the Galactic Hegemony. There are
-heists, chases, escapes, unwise deals, blaster fights, deceptions,
-betrayals, victories, and high adventure among the stars.
-
-We play to find out if our spaceship crew can thrive amidst the
-teeming threats of powerful criminal syndicates, warring noble
-families, dangerous aliens, strange mystics, ruins of lost civilizations,
-and each crew member’s own foibles and vices.
-
 ## Common Knowledge
 The Hegemony rules the galaxy. Closer to the Core, things are locked down pretty tight, but this is the Procyon Sector, and a lot of that ruling is in name only around here.  The Hegemony is a byzantine mess of Great Houses, Tech Guilds, Official Cults, and other officious assholes.  Against the Hegemony are the Syndicates: Criminals, pirates, renegades, the Syndicates do things their own way, but doesn't make them righteous. And various Weird groups of aliens, cultists, and ideologies seek to manipulate the energy of the Way for their own ends.
 
@@ -28,6 +17,8 @@ Hyperspace lanes, four systems, and jumpgates to more
 and less fortunate parts of known space. This far out, there is less
 of a Hegemonic presence, and local powers include pirate queens,
 criminal syndicates, and legitimate corporate interests.
+
+Currency in the Procyon Sector is the Hegemonic Credit. A Credit is worth about $10. Criminal scores are lucrative and spaceships are expensive, so when the game refers to Cred, it's actually a kilocredit.  $10,000 is enough money to get scoundrels with a starship to listen.
 
 The Way is a mystical field of energy that binds the universe together. Some people can tap into the Way to do impossible things, but everyone living is just a ignorant child compared to the Ur. The Ur, a vanished race (or races) of powerful aliens. Their ruins and artifacts dot space. Two classes of Ur relics are pretty common. Urbots have an AI core in a modern robot chassis. By law, Urbots are supposed to mindwiped every year to prevent them from gaining sentience, but that's not always followed.
 
