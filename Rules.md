@@ -43,7 +43,7 @@ In *Free Play* you're just going around, talking to people and doing stuff.  Gen
 On a *Score*, the party is trying to do some specific daring heist or job. We start with a Plan (Assault, Deception, Infiltration, Mystic, Social, or Transport), a key detail, and roll Engagement, and then we play from there. Because planning for contingencies is kind of boring, Scum & Villainy gets around that by using **Flashbacks**.  Say that you're doing an action in the past which impacts the current situation.  Flashbacks have a stress cost depending on how complex or unlikely they are.
 
 >* **0 stress:** An ordinary action for which you had easy opportunity.
-The Muscle co nsorte d with her friend to agree to arrive at the dice
+The Muscle consorted with her friend to agree to arrive at the dice
 game ahead of time and suddenly spring out as a surprise ally.
 
 >* **1 stress :** A complex action or unlikely opportunity. The Scoundrel
