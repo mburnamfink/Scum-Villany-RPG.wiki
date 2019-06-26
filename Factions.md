@@ -1,15 +1,41 @@
 ### Hegemony
-|-----------------|---|
-|Name|Tier|
-|Guild of Engineers | V |
-|Church of Stellar |Flame IV|
-|Counters Guild |IV|
-|Starless Veil| IV|
-|51st Legion |III|
-|House Malklaith |III|
-|Isotropa Max Secure |III|
-|Starsmiths Guild| III|
-|Cult of the Seekers |II|
-|Hegemonic News Network |II|
-|Yaru (Makers Guild)| II|
-|Concordiat Knights| I|
+* Guild of Engineers
+* Church of Stellar Flame
+* Counters Guild
+* Starless Veil
+* 51st Legion 
+* House Malklaith
+* Isotropa Max Secure
+* Starsmiths Guild
+* Cult of the Seekers
+* Hegemonic News Network
+* Yaru (Makers Guild)
+* Concordiat Knights
+
+### Criminal Syndicates
+* Lost Legion
+* Scarlet Wolves
+* Vorex
+* Ashen Knives
+* Borniko Syndicate
+* Draxler’s Raiders
+* The Maelstrom
+* Echo Wave Riders
+* Janus Syndicate
+* Turner Society
+* Cobalt Syndicate
+* Dyrinek Gang
+* Wreckers
+
+### Weirdness
+* Sah’iir
+* Suneaters
+* The Agony
+* Ashtari Cult
+* Vignerons
+* Ghosts
+* Mendicants
+* Nightspeakers
+* Acolytes of Brashkadesh
+* Conclave 01
+* Vigilance
