@@ -12,7 +12,7 @@ Beyond that, Ur artifacts could do literally _anything_. The only predictable th
 ![Procyon Sector Map](https://github.com/mburnamfink/Scum-Villany-RPG/blob/master/img/Procyon%20Sector.JPG)
 
 ## Systems
-* [[Rin:]] The entry point to the Procyon sector, Rin was colonized
+* [[Rin]] The entry point to the Procyon sector, Rin was colonized
 a little over a hundred years ago by House Nim-Amar.
 It has never been an important sector, so Malklaith’s
 never invested more than a minimum of resources in
