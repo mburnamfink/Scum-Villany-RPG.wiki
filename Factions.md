@@ -1,3 +1,5 @@
+In order of power, so big dogs on top, little guys at the bottom.
+
 ### Hegemony
 * Guild of Engineers
 * Church of Stellar Flame
