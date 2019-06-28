@@ -38,7 +38,7 @@ You have some special Clocks on your character sheets.  Stress is used to surviv
 ## Play Cycle and Flashbacks
 Scum & Villainy has three distinct modes of play.
 
-In *Free Play* you're just going around, talking to people and doing stuff.  Generally, dice aren't rolled, and if they are, they're Fortune Rolls, which don't have consequences attached, just generally how smooth things are going.
+In *Free Play* you're just going around, talking to people and doing stuff.  Generally, dice aren't rolled, and if they are, they're Fortune Rolls, which don't have consequences attached, just a sense of how smooth things are going and if circumstances break for or against you.
 
 On a *Score*, the party is trying to do some specific daring heist or job. We start with a Plan (Assault, Deception, Infiltration, Mystic, Social, or Transport), a key detail, and roll Engagement, and then we play from there. Because planning for contingencies is kind of boring, Scum & Villainy gets around that by using **Flashbacks**.  Say that you're doing an action in the past which impacts the current situation.  Flashbacks have a stress cost depending on how complex or unlikely they are.
 
