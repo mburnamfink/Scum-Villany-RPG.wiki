@@ -18,7 +18,7 @@ and less fortunate parts of known space. This far out, there is less
 of a Hegemonic presence, and local powers include pirate queens,
 criminal syndicates, and legitimate corporate interests.
 
-Currency in the Procyon Sector is the Hegemonic Credit. A Credit is worth about $10. Criminal scores are lucrative and spaceships are expensive, so when the game refers to Cred, it's actually a kilocredit.  $10,000 is enough money to get scoundrels with a starship to listen.
+Currency in the Procyon Sector is the Hegemonic Credit. A Credit is worth about $10. Criminal scores are lucrative and spaceships are expensive, so when the game refers to Cred, it's actually a kilocredit.  $10,000 is enough money to get scoundrels with a starship interested, and most jobs pay between 2 and 10 Cred.
 
 The Way is a mystical field of energy that binds the universe together. Some people can tap into the Way to do impossible things, but everyone living is just a ignorant child compared to the Ur. The Ur, a vanished race (or races) of powerful aliens. Their ruins and artifacts dot space. Two classes of Ur relics are pretty common. Urbots have an AI core in a modern robot chassis. By law, Urbots are supposed to mindwiped every year to prevent them from gaining sentience, but that's not always followed.
 
