@@ -29,7 +29,7 @@ When you're doing something where there is a chance of failure. *"Time to get ou
     * 1-3: Failure with Consequence.
 5) Optionally Resist the Consquences.
     * Roll Attribute. 6 - highest D is how much Stress you Fill.  If you Crit, clear a Stress
-6) If the situation was Risky and you rolled at least one 6 without spending a Gambit, gain a Gambit. If the situation was desperate, mark XP.
+6) If the situation was Risky and you rolled at least one 6 without spending a Gambit, gain a Gambit. If the situation was Desperate, mark XP.
 
 Generally, doing stuff involves Filling and Clearing Clocks. A Clock is a threat of something that might happen. When it's filled, the situation changes. Some clocks can go backwards, or in game terms are Cleared.
 
