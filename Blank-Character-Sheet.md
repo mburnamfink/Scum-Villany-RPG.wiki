@@ -9,7 +9,7 @@
 * Background:
 
 
-* XP (n of 8): 0
+* Playbook XP (n of 8): 0
 * Stress (max 9): 0
 
 Actions|Rating|
