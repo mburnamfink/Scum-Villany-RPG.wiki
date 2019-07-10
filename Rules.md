@@ -18,7 +18,7 @@ When you're doing something where there is a chance of failure. *"Time to get ou
 1) State what you want and how you're doing it: *Get to the ship. Run and dodge.*
 2) We'll agree on one of the 12 Actions listed on your character sheet. I state Position (Controlled, Risky, Dangerous) and likely Effect (Increased, Expected, Reduced)
 3) You have base dice equal to your Action Rating. Optionally gain extra dice by:
-    * Push Yourself (2 Stress) for +1d
+    * Push Yourself (2 Stress) for +1d or Increased Effect
     * Get an Assist from a teammate for +1d (1 of their Stress)
     * Use a Gambit for +1d
     * Take a Devil's Bargain for +1d.
