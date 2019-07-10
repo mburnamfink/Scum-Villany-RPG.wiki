@@ -1,4 +1,4 @@
-###[[The Stardancer]]
+### [[The Stardancer]]
 
 Rules
 * [[Rules]]
