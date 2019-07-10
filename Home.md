@@ -5,6 +5,6 @@ We play to find out if our spaceship crew can thrive amidst the teeming threats 
 * [[Rules]]
 * [[Procyon Sector]]
 * [[Characters]]
-*[[The Stardancer]]
+* [[The Stardancer]]
 
 90% of the text is from GM/player handouts on the official site. A small portion is from the rulebook.
