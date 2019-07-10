@@ -12,6 +12,7 @@ Places
 
 Characters
 * [[Blank Character Sheet]]
+* [[Backgrounds]]
 
 Factions
 * [[Factions]]
