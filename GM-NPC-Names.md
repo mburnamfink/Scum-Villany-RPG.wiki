@@ -1,33 +1,33 @@
 # ATTENTION PLAYERS: THIS IS A GM'S PAGE
 **There are no deep secrets here, just names and bits of trivia to flesh out the world. Reading this won't help you "beat" me, but it might reduce the magic**
 
-Allyin Adam Armitage Abrax Azari Arina
+Allyin Adam Armitage Abrax Azari Arina Angel
 
-Bettina Boyd Bobbie Braun Bjorn Bonzath
+Bettina Boyd Bobbie Braun Bjorn Bonzath Basil Belikova
 
 Corvin Cigix Chang
 
-Duncan Deltar Duan
+Duncan Deltar Duan Dmitry
 
-Esther
-
+Esther Elisa Encarnación
+ 
 Falcone
 
-Gao Gerrold 
+Gao Gerrold Gennady
 
 HanYuen Hansie
 
-Jakobi Juandre
+Jakobi Juandre Jed Jolene Jaco
 
-Kyun Katarina
+Kyun Katarina Kandy Kieran Karski
 
 Isaac Inzo
 
-Lovell Layla Liao
+Lovell Layla Liao Leonardo Ladzimir
 
-Matthias Mhari Marko
+Matthias Mhari Marko Masserau
 
-Nellie Nguygen 
+Nellie Nguygen Nozdrin
 
 Omi Otik
 
@@ -35,19 +35,21 @@ Pearl Ping
 
 Queevain Qian
 
-Rosslin Riana Ruza
+Rosslin Riana Ruza Regina
 
-Samara Stian Sybella
+Samara Stian Sybella Silas Sunray Shannon Sviontak
 
-Thom Tao Tatjnana
+Thom Tao Tatjnana Trigger Tassis
 
 Unkruns
 
-Varko Vohrets Vedran
+Varko Vohrets Vedran Verne
 
-Xavier Xia
+Whisper Webber
 
-YoonSook
+Xavier Xia Xirau
+
+YoonSook Yvonne
 
 Zara Zvonimir
 
