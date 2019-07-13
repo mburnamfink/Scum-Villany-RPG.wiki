@@ -1,21 +1,22 @@
-## [[The Stardancer]]
+* **[[The Stardancer]]**
 
-Rules
+## Rules
 * [[Rules]]
+* [[Downtime]]
 
-Places
+## Places
 * [[Procyon Sector]]
 * [[Rin]]
 * [[Holt]]
 * [[Iota]]
 * [[Brekk]]
 
-Characters
+## Characters
 * [[Blank Character Sheet]]
 * [[Backgrounds]]
 
-Factions
+## Factions
 * [[Factions]]
 
-NPCs
+## NPCs
 * [Captain Jann Brodie](https://github.com/mburnamfink/Scum-Villany-RPG/wiki/Characters)
