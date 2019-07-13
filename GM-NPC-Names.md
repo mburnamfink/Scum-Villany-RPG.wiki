@@ -1,3 +1,6 @@
+# ATTENTION PLAYERS: THIS IS A GM'S PAGE
+**There are no deep secrets here, just names and bits of trivia to flesh out the world**
+
 Allyin Adam Armitage Abrax Azari Arina
 
 Bettina Boyd Bobbie Braun Bjorn Bonzath
