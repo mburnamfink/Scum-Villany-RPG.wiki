@@ -99,5 +99,5 @@ Advance your healing clock per level (1-3: one, 4/5: two, 6: three, crit: five).
 
 **Repair:** Spend 1 cred to repair one level of damage to a ship system.
 
-*Train:** Mark 1 xp for an attribute or your playbook (+1 xp if you have the appropriate
+**Train:** Mark 1 xp for an attribute or your playbook (+1 xp if you have the appropriate
 crew Training upgrade _You have Training: Insight_). You can train a given xp track only once per downtime.
