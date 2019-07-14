@@ -2,6 +2,7 @@
 **There are no deep secrets here, just names and bits of trivia to flesh out the world. Reading this won't help you "beat" me, but it might reduce the magic**
 
 Names|
+
 Allyin, Adam, Armitage, Abrax, Azari, Arina, Angel,
 
 Bettina, Boyd, Bobbie, Braun, Bjorn, Bonzath, Basil, Belikova,
