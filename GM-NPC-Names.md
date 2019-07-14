@@ -1,7 +1,7 @@
 # ATTENTION PLAYERS: THIS IS A GM'S PAGE
 **There are no deep secrets here, just names and bits of trivia to flesh out the world. Reading this won't help you "beat" me, but it might reduce the magic**
 
-Names|
+[Names,
 
 Allyin, Adam, Armitage, Abrax, Azari, Arina, Angel,
 
@@ -53,6 +53,5 @@ Xavier,Xia, Xirau,
 
 YoonSook, Yvonne,
 
-Zara, Zvonimir,
-|
+Zara, Zvonimir,]
 
