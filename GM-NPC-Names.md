@@ -1,55 +1,57 @@
 # ATTENTION PLAYERS: THIS IS A GM'S PAGE
 **There are no deep secrets here, just names and bits of trivia to flesh out the world. Reading this won't help you "beat" me, but it might reduce the magic**
 
-Allyin Adam Armitage Abrax Azari Arina Angel
+Names|
+Allyin, Adam, Armitage, Abrax, Azari, Arina, Angel,
 
-Bettina Boyd Bobbie Braun Bjorn Bonzath Basil Belikova
+Bettina, Boyd, Bobbie, Braun, Bjorn, Bonzath, Basil, Belikova,
 
-Corvin Cigix Chang
+Corvin, Cigix, Chang,
 
-Duncan Deltar Duan Dmitry
+Duncan, Deltar, Duan, Dmitry,
 
-Esther Elisa Encarnación
+Esther, Elisa, Encarnación,
  
-Falcone
+Falcone,
 
-Gao Gerrold Gennady
+Gao, Gerrold, Gennady,
 
-HanYuen Hansie
+Han Yuen, Hansie,
 
-Jakobi Juandre Jed Jolene Jaco
+Jakobi, Juandre, Jed, Jolene, Jaco,
 
-Kyun Katarina Kandy Kieran Karski
+Kyun, Katarina, Kandy, Kieran, Karski,
 
-Isaac Inzo
+Isaac, Inzo,
 
-Lovell Layla Liao Leonardo Ladzimir
+Lovell, Layla, Liao, Leonardo, Ladzimir,
 
-Matthias Mhari Marko Masserau
+Matthias, Mhari, Marko, Masserau,
 
-Nellie Nguygen Nozdrin
+Nellie, Nguygen, Nozdrin,
 
-Omi Otik
+Omi, Otik,
 
-Pearl Ping
+Pearl, Ping,
 
-Queevain Qian
+Queevain, Qian,
 
-Rosslin Riana Ruza Regina
+Rosslin, Riana, Ruza, Regina,
 
-Samara Stian Sybella Silas Sunray Shannon Sviontak
+Samara, Stian, Sybella, Silas, Sunray, Shannon, Sviontak,
 
-Thom Tao Tatjnana Trigger Tassis
+Thom, Tao, Tatjnana, Trigger, Tassis,
 
-Unkruns
+Unkruns,
 
-Varko Vohrets Vedran Verne
+Varko, Vohrets, Vedran, Verne,
 
-Whisper Webber
+Whisper, Webber,
 
-Xavier Xia Xirau
+Xavier,Xia, Xirau,
 
-YoonSook Yvonne
+YoonSook, Yvonne,
 
-Zara Zvonimir
+Zara, Zvonimir,
+|
 
