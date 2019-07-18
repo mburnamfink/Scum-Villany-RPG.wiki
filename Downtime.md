@@ -53,7 +53,7 @@ available.
 Bad things could happen, from ship trouble, to bounty hunters, to the weirdness of space.
 
 ### Downtime
-Between jobs, you may pursue** two downtime activities**, attending to personal needs and side
+Between jobs, you may pursue **two downtime activities**, attending to personal needs and side
 projects. (If you’re at War with a faction, you only get one activity.) You may take additional
 actions by spending 1 cred for each extra action. You also recover all of your armor uses.
 
