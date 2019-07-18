@@ -56,4 +56,4 @@ the former owner of the property and learned who its architect
 was—an architect that can be compelled to reveal the location
 of the hidden vault.
 
-After the Score, we split the loot, pay for upkeep on the ship, establish how much Heat the job generated and what entanglements arise, and then you get two Downtime Actions to Indulge Your Vice and recover stress, Train, Law Low, or work on a long term project.
+After the Score, we split the loot, pay for upkeep on the ship, establish how much Heat the job generated and what entanglements arise, and then you get two [[Downtime]] Actions to Indulge Your Vice and recover stress, Train, Law Low, or work on a long term project.
