@@ -14,6 +14,7 @@
 ## Characters
 * [[Blank Character Sheet]]
 * [[Backgrounds]]
+* [[Finn Daily]]
 
 ## Factions
 * [[Factions]]
