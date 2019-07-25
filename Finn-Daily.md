@@ -1,24 +1,19 @@
 # Name
-Josiah Weatherly
+Finn Daily
 
 # Alias
-Jojo, Weather Man
+Lucky Finn
 
 # Look
-An elder priest with bushy eyesbrows with a monkly tonsure haircut, he is
-always seen wearing a deep purple robe while a yin yang pendant hangs in front
-of his chest. He is often seen carrying an electronic tablet and also a rare
-sight these days, a book made from dead Earth trees. He is sometimes wearing
-multiple necklaces and rings of various stones collected from his travels.  He
-wears some brown tattered looking sandals.
+Donning his trusty leather jacket, tight pants, and black boots, Finn Daily is a smooth operator with a ....
 
 # Heritage
 
-Imperial
+Colonist
 
 # Background
 
-Noble
+Syndicate
 
 # Starting Ability
 
