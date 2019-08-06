@@ -37,6 +37,6 @@ Starting Gambits: 2
 **Insight Training**: Mark 2 XP when you use a downtime action to train Insight
 
 ## Special Abilities
-** The Getaway: **You gain potency when you **scramble** or **helm** to avoid
+**The Getaway:** You gain potency when you **scramble** or **helm** to avoid
 capture or run a blockade. When doing a delivery job, take +1d to the
 engagement roll.
