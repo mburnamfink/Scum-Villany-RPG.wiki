@@ -9,9 +9,9 @@ Starting Gambits: 2
 * Weapons: 1
 
 * Upkeep: 2
-* Missed Upkeeps: 0
+* Missed Upkeeps: 1
 
-* Crew XP (of 8): 0
+* Crew XP (of 8): 2
 * Cred: 0
 * Debt: 0
 
@@ -40,3 +40,6 @@ Starting Gambits: 2
 **The Getaway:** You gain potency when you **scramble** or **helm** to avoid
 capture or run a blockade. When doing a delivery job, take +1d to the
 engagement roll.
+
+## Contacts
+T'kala, a dockmaster.
