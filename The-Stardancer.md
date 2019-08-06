@@ -24,7 +24,7 @@ Starting Gambits: 2
 **Smuggling Compartments:** Like a cargo hold (can carry a small shipment), but it won’t show up on routine scans or visual inspections of the ship. At 3+ hull rating, has life support for smuggling people too.
 
 ### Engines: 2/2
-**Jump Drive: **A special engine that can activate the Ur gates that connect systems and translate the ship into hyperspace lanes.
+**Jump Drive:** A special engine that can activate the Ur gates that connect systems and translate the ship into hyperspace lanes.
 
 **Afterburners:** Dumps raw fuel into the engines for a short burst of speed. May treat engines as one higher rating for a roll, but it may damage them.
 
