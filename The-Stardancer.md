@@ -5,7 +5,7 @@ Starting Gambits: 2
 * Crew Rating: 0
 * Hull: 2
 * Engines: 2
-* Comms: 0
+* Comms: 1
 * Weapons: 1
 
 * Upkeep: 2
@@ -30,6 +30,9 @@ Starting Gambits: 2
 
 ### Weapons: 1/1
 **Particle cannons:** Pew! Pew! Usually fixed in one direction on personal vessels. Often cross linked. Not legal without license.
+
+### Comms
+**Fake Transponder**: Usable remotely, this system can broadcast a different ship’s signal or play a powerful recording or sensor echoes (or act as a beacon).
 
 ### Auxiliary
 **Galley:** A combined kitchen and serving area for meals. Greatly facilitates longer trips. Includes fresh food storage.
