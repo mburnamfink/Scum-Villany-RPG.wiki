@@ -4,14 +4,14 @@ Starting Gambits: 2
 
 * Crew Rating: 0
 * Hull: 2
-* Engines: 2
+* Engines: 3
 * Comms: 1
 * Weapons: 1
 
 * Upkeep: 2
-* Missed Upkeeps: 1
+* Missed Upkeeps: 0
 
-* Crew XP (of 8): 2
+* Crew XP (of 8): 1
 * Cred: 0
 * Debt: 0
 
@@ -43,6 +43,11 @@ Starting Gambits: 2
 **The Getaway:** You gain potency when you **scramble** or **helm** to avoid
 capture or run a blockade. When doing a delivery job, take +1d to the
 engagement roll.
+
+**Just Passing Through:** During payoff, take -1 heat. When your heat is
+4 or less, you get +1d to deceive people when you pass yourselves off
+as ordinary citizens, and you still have two downtime activities even if
+you’re at War (-3) with any faction, as they have trouble locating you.
 
 ## Contacts
 T'kala, a dockmaster.
