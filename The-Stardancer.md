@@ -4,7 +4,7 @@ Starting Gambits: 2
 
 * Crew Rating: 0
 * Hull: 2
-* Engines: 3
+* Engines: 2
 * Comms: 1
 * Weapons: 1
 
